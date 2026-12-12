@@ -40,6 +40,7 @@
 
 - [One-card tarot reading](https://tarovia.secondwindltd.xyz/tools/one-card-tarot/) - Draws a single card. *(maintainer's project)*
 - [Three-card tarot reading](https://tarovia.secondwindltd.xyz/tools/three-card-tarot/) - Draws a three-card spread. *(maintainer's project)*
+- [Universe Talk](https://universe.talk/) - Ask a question, choose one of the 78 cards and read an AI interpretation. One free question a day without an account; more questions are paid.
 
 Tarot is a tool for reflection and entertainment, not prediction or professional advice.
 
