@@ -18,6 +18,7 @@
 - [Biddy Tarot](https://biddytarot.com/) - Tarot card meanings and online tarot courses.
 - [Golden Thread Tarot](https://goldenthreadtarot.com/) - A site and app for learning to read tarot, with its own illustrated deck.
 - [Labyrinthos](https://labyrinthos.co/) - Tarot learning resources, decks and an app.
+- [Tarot: Major Arcana Scan](https://play.google.com/store/apps/details?id=com.play3rs.tarotia) - Android app: photograph a spread laid with your own physical deck, confirm the recognized cards, then read them with nine spreads, meanings for all 78 cards and a journal of your readings. Free with optional subscription.
 
 ## Open data and APIs
 
