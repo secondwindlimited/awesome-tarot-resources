@@ -25,6 +25,7 @@
 - [corpora](https://github.com/dariusk/corpora) - A collection of small datasets for creative projects, including tarot interpretations.
 - [tarot-api](https://github.com/ekelen/tarot-api) - A simple REST API for the cards of the Rider-Waite-Smith deck.
 - [tarot-json](https://github.com/metabismuth/tarot-json) - A tarot dataset in JSON, with card images.
+- [tarot-mcp-server](https://github.com/mazycc/tarot-mcp-server) - Open-source MCP server and 78-card Rider-Waite factual dataset for AI assistants, with upright/reversed meanings and deterministic draws. MIT.
 
 ## Developer tools
 
