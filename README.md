@@ -18,6 +18,7 @@
 - [Biddy Tarot](https://biddytarot.com/) - Tarot card meanings and online tarot courses.
 - [Golden Thread Tarot](https://goldenthreadtarot.com/) - A site and app for learning to read tarot, with its own illustrated deck.
 - [Labyrinthos](https://labyrinthos.co/) - Tarot learning resources, decks and an app.
+- [Tarot: Three Card Spread](https://play.google.com/store/apps/details?id=com.play3rs.tarot) - Android app with a daily card, card meanings and multiple spreads.
 
 ## Open data and APIs
 
